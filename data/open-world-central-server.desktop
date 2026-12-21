@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Open World Central Server
+Comment=Host the central server that Open World players connect to
+Exec=open-world-central-server
+Icon=network-server
+Terminal=false
+Categories=Game;Network;
